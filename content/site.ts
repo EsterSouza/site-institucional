@@ -184,9 +184,9 @@ export const SEGMENTOS: Segmento[] = [
         aprender: [],
         aplicar: [
             {
-                nome: "Pasta Sanitária POPs e Fichas para Estética",
-                detalhe: "142 documentos: POPs por procedimento, fichas de anamnese e documentos base.",
-                preco: "R$ 42,97",
+                nome: "Pasta Sanitária para Estética",
+                detalhe: "133 modelos em Word: POPs, termos de consentimento, registros e fichas.",
+                preco: "R$ 67",
                 link: "https://estetica.consultorasanitaria.com.br",
                 botao: "Ver a pasta",
             },
