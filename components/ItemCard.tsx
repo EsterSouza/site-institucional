@@ -20,6 +20,7 @@ export default function ItemCard({ item }: { item: Item }) {
     );
     return (
         <article className="cartao item" id={cupom ? "bf26-oferta" : undefined}>
+            {item.selo && <span className="selo-bf">{item.selo}</span>}
             <h3>{item.nome}</h3>
             <p>{item.detalhe}</p>
             {item.preco && !item.black && <span className="item-preco">{item.preco}</span>}

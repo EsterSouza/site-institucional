@@ -74,6 +74,7 @@ export type Item = {
     detalhe: string;
     preco?: string;
     black?: string; // preço na Black November (até BF_FIM)
+    selo?: string; // rótulo acima do nome (ex.: "Nova versão 2026")
     link: string;
     botao: string;
 };
@@ -185,8 +186,8 @@ export const SEGMENTOS: Segmento[] = [
         aplicar: [
             {
                 nome: "Pasta Sanitária para Estética",
-                detalhe: "133 modelos em Word: POPs, termos de consentimento, registros e fichas.",
-                preco: "R$ 67",
+                selo: "Nova versão 2026",
+                detalhe: "Reformulada e mais completa: modelos de POPs, termos, fichas, registros e planilhas, com marcadores para os seus dados.",
                 link: "https://estetica.consultorasanitaria.com.br",
                 botao: "Ver a pasta",
             },
