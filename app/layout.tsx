@@ -72,7 +72,7 @@ const jsonLd = {
     logo: `${BASE_URL}/logo-azul.png`,
     sameAs: ["https://instagram.com/treinavisa"],
     email: "contato@treinavisa.com.br",
-    telephone: "+55-21-99053-0863",
+    telephone: "+55-21-99087-7378",
     founder: {
         "@type": "Person",
         name: "Ester Caiafa",

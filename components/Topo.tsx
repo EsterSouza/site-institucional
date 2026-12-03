@@ -8,7 +8,8 @@ const LINKS = [
     { href: "/blog", texto: "Blog" },
     { href: "/#contato", texto: "Contato" },
 ];
-const ZAP = whatsapp("Olá! Vim pelo site do TreinaVISA.");
+const ZAP_TOPO = whatsapp("Olá! Vim pelo site do TreinaVISA, pelo botão do topo.");
+const ZAP_MENU = whatsapp("Olá! Vim pelo site do TreinaVISA, pelo menu do celular.");
 
 export default function Topo() {
     return (
@@ -21,7 +22,7 @@ export default function Topo() {
                     {LINKS.map((l) => (
                         <Link key={l.href} href={l.href}>{l.texto}</Link>
                     ))}
-                    <a className="btn btn-azul" href={ZAP} target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                    <a className="btn btn-azul" href={ZAP_TOPO} target="_blank" rel="noopener noreferrer">WhatsApp</a>
                 </nav>
                 {/* No celular, o menu abre sem JavaScript. */}
                 <details className="topo-mobile">
@@ -30,7 +31,7 @@ export default function Topo() {
                         {LINKS.map((l) => (
                             <Link key={l.href} href={l.href}>{l.texto}</Link>
                         ))}
-                        <a className="btn btn-azul" href={ZAP} target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
+                        <a className="btn btn-azul" href={ZAP_MENU} target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
                     </nav>
                 </details>
             </div>

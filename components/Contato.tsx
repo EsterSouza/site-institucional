@@ -75,7 +75,7 @@ export default function Contato() {
                 <button className="btn btn-azul btn-largo" type="submit">Enviar pelo WhatsApp</button>
             </form>
             <div className="canais">
-                <a className="cartao canal" href={CONTATO.whatsappLink} target="_blank" rel="noopener noreferrer">
+                <a className="cartao canal" href={whatsapp("Olá! Vim pelo site do TreinaVISA, pelo cartão de WhatsApp da seção Contato.")} target="_blank" rel="noopener noreferrer">
                     <b>WhatsApp</b><span>{CONTATO.whatsapp}</span>
                 </a>
                 <a className="cartao canal" href={`mailto:${CONTATO.email}`}>

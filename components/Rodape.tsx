@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CONTATO, SEGMENTOS } from "@/content/site";
+import { CONTATO, SEGMENTOS, whatsapp } from "@/content/site";
 
 export default function Rodape() {
     return (
@@ -29,7 +29,7 @@ export default function Rodape() {
                     <div>
                         <h3>Contato</h3>
                         <ul>
-                            <li><a href={CONTATO.whatsappLink} target="_blank" rel="noopener noreferrer">WhatsApp {CONTATO.whatsapp}</a></li>
+                            <li><a href={whatsapp("Olá! Vim pelo site do TreinaVISA, pelo WhatsApp do rodapé.")} target="_blank" rel="noopener noreferrer">WhatsApp {CONTATO.whatsapp}</a></li>
                             <li><a href={`mailto:${CONTATO.email}`}>{CONTATO.email}</a></li>
                             <li><a href={CONTATO.instagramLink} target="_blank" rel="noopener noreferrer">Instagram {CONTATO.instagram}</a></li>
                         </ul>

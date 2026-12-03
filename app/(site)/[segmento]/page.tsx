@@ -62,7 +62,7 @@ export default function PaginaSegmento({ params }: { params: { segmento: string 
                         <a
                             className="btn btn-zap btn-largo"
                             style={{ justifySelf: "start" }}
-                            href={whatsapp(`Olá! Tenho um negócio de ${s.nome.toLowerCase()} e quero ajuda para escolher.`)}
+                            href={whatsapp(`Olá! Vim pela página de ${s.nome === "ILPI" ? s.nome : s.nome.toLowerCase()} do site do TreinaVISA e quero ajuda para escolher o que faz sentido para o meu negócio.`)}
                             target="_blank"
                             rel="noopener noreferrer"
                         >

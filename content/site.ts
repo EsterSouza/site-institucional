@@ -2,8 +2,9 @@
 // Preços conferidos na Cakto em 01/11/2026.
 
 export const CONTATO = {
-    whatsapp: "(21) 99053-0863",
-    whatsappLink: "https://wa.me/5521990530863",
+    // Comercial (99087-7378) desde 02/12/2026: o número da Ester fica só para clientes.
+    whatsapp: "(21) 99087-7378",
+    whatsappLink: "https://wa.me/5521990877378",
     email: "contato@treinavisa.com.br",
     instagram: "@treinavisa",
     instagramLink: "https://instagram.com/treinavisa",
@@ -15,6 +16,8 @@ export const CONTATO = {
 export const BF_FIM = "2026-12-01T00:00:00-03:00";
 export const BF_CUPOM = "PORTAL11";
 
+// Cada botão tem a frase dele: o relatório de origem do WhatsApp (ERP, card 10301) reconhece o
+// botão pelo começo da mensagem. Duas frases nunca podem ser iguais nem começar uma com a outra.
 export function whatsapp(texto: string) {
     return `${CONTATO.whatsappLink}?text=${encodeURIComponent(texto)}`;
 }
