@@ -5,7 +5,7 @@ import { ARTIGOS } from "@/content/artigos";
 const BASE_URL = "https://www.treinavisa.com.br";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-    const paginas = ["", ...SEGMENTOS.map((s) => `/${s.slug}`), "/blog", "/politica-de-privacidade"].map((r) => ({
+    const paginas = ["", ...SEGMENTOS.map((s) => `/${s.slug}`), "/selo", "/selo/ilpi", "/selo/clinicas", "/blog", "/politica-de-privacidade"].map((r) => ({
         url: `${BASE_URL}${r}`,
         changeFrequency: "weekly" as const,
         priority: r === "" ? 1 : 0.8,
