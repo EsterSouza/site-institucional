@@ -497,24 +497,29 @@ html:not(.bf-on) .so-bf, .bf-on .sem-bf { display: none !important; }
 }
 
 /* Selo TreinaVISA (/selo): destino do QR da placa. Azul da marca; lilás e rosa só nas faixas de risco. */
-.selo-topo { background: #fff; border-bottom: 1px solid var(--borda); padding: 24px 0 32px; }
+.selo-topo { background: var(--azul); color: #fff; padding: 24px 0 32px; }
+.selo-topo .kicker { color: #cfe0ff; }
+.selo-topo h1 { color: #fff; }
+.btn-branco { background: #fff; color: var(--azul); }
 .selo-topo-in { display: grid; gap: 20px; }
 .selo-topo-texto { display: grid; gap: 12px; align-content: center; }
 .selo-topo h1 { font-size: 30px; font-weight: 700; }
-.selo-topo h1 em { font-style: normal; color: var(--azul); }
-.selo-apoio { font-size: 15.5px; color: var(--mudo); }
+.selo-topo h1 em { font-style: normal; color: #bcd3ff; }
+.selo-apoio { font-size: 15.5px; color: #e3ecfc; }
 
 .selo-topo-btn { font-size: 15px; min-height: 48px; margin-top: 6px; }
 .selo-chamada .btn, .selo-fim .btn { font-size: 15px; min-height: 48px; }
 .selo-equipe { display: grid; gap: 10px; }
-.selo-equipe-titulo { font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--mudo); }
+.selo-equipe-titulo { font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #cfe0ff; }
 .selo-equipe ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .selo-equipe li { display: grid; grid-template-columns: 52px 1fr; gap: 12px; align-items: center; }
 .selo-equipe img { width: 52px; height: 64px; object-fit: cover; object-position: center 15%; border-radius: var(--raio); }
 .selo-equipe b { display: block; font-size: 15.5px; line-height: 1.25; }
-.selo-equipe span { display: block; font-size: 13.5px; color: var(--mudo); line-height: 1.35; }
+.selo-equipe span { display: block; font-size: 13.5px; color: #dbe6fb; line-height: 1.35; }
+.selo-arte { width: min(100%, 320px); height: auto; justify-self: center; filter: drop-shadow(0 12px 24px rgba(7, 24, 46, .35)); }
+.selo-regras { margin-top: 20px; font-size: 15px; min-height: 48px; }
 .selo-tipos { display: grid; gap: 12px; margin-top: 24px; }
-.selo-tipos a { display: grid; gap: 4px; text-decoration: none; min-height: 48px; border-left: 4px solid var(--azul); }
+.selo-tipos a { display: grid; gap: 4px; text-decoration: none; min-height: 48px; border: 0; border-left: 6px solid var(--navy); color: var(--navy); }
 .selo-tipos b { font-family: var(--font-titulo), sans-serif; font-size: 19px; }
 .selo-tipos span { color: var(--azul); font-weight: 700; font-size: 15px; }
 
@@ -597,7 +602,15 @@ html:not(.bf-on) .so-bf, .bf-on .sem-bf { display: none !important; }
     .selo-topo h1 { font-size: 56px; }
     .selo-apoio { font-size: 19px; }
     .selo-topo-btn { justify-self: start; }
-    .selo-equipe { background: var(--fundo); border: 1px solid var(--borda); border-radius: var(--raio); padding: 24px; gap: 16px; }
+    .selo-equipe { background: rgba(255, 255, 255, .1); border: 1px solid rgba(255, 255, 255, .25); border-radius: var(--raio); padding: 24px; gap: 16px; }
+    .com-arte { grid-template-columns: 1.3fr 1fr; grid-template-rows: auto auto; row-gap: 32px; }
+    .com-arte .selo-topo-texto { grid-column: 1; grid-row: 1; }
+    .com-arte .selo-equipe { grid-column: 1; grid-row: 2; }
+    .com-arte .selo-arte { grid-column: 2; grid-row: 1 / 3; width: 100%; max-width: 460px; }
+    .com-arte .selo-equipe li { grid-template-columns: 64px 1fr; align-items: center; }
+    .com-arte .selo-equipe img { width: 64px; height: 80px; aspect-ratio: auto; }
+    .com-arte .selo-equipe b { font-size: 16.5px; }
+    .com-arte .selo-equipe span { font-size: 14px; }
     .selo-equipe ul { grid-auto-flow: column; grid-auto-columns: 1fr; gap: 20px; }
     .selo-equipe li { grid-template-columns: 1fr; align-items: start; gap: 12px; }
     .selo-equipe img { width: 100%; height: auto; aspect-ratio: 4 / 5; }

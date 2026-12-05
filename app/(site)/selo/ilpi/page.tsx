@@ -4,7 +4,7 @@ import { ANA, ESTER, SeloEquipe, SeloFim, SeloOQueE } from "@/components/Selo";
 
 // Destino do QR code da placa do Selo TreinaVISA 2026 nas ILPIs. O endereço /selo/ilpi fica gravado
 // na placa: nunca mudar nem redirecionar. Só os critérios da ILPI; clínicas ficam em /selo/clinicas.
-// Sem lista de unidades premiadas (Ester, 03/12/2026).
+// Sem lista de unidades que receberam o selo (Ester, 03/12/2026). O selo não é prêmio nem certificação.
 // Texto tirado de "regras-selo-2026.html" (C:\Saas\App\docs\selo-treinavisa).
 
 export const metadata: Metadata = {
@@ -14,6 +14,8 @@ export const metadata: Metadata = {
     alternates: { canonical: "/selo/ilpi" },
 };
 
+// PDF das regras no Drive da Ester, com link público (sessão da placa, 05/12/2026).
+const REGRAS_PDF = "https://drive.google.com/file/d/1j4nCYjSgRB85DhTu0RewHjZigRTUI-yY/view";
 const ZAP_ILPI = whatsapp("Olá! Vim pela página do Selo TreinaVISA e quero a auditoria anual na minha ILPI.");
 const ZAP_FIM = whatsapp("Olá! Vim pela página do Selo TreinaVISA de ILPI e quero conhecer a auditoria sanitária anual.");
 
@@ -49,15 +51,22 @@ export default function SeloIlpi() {
     return (
         <>
             <section className="selo-topo">
-                <div className="wrap selo-topo-in">
+                <div className="wrap selo-topo-in com-arte">
                     <div className="selo-topo-texto">
                         <span className="kicker">Selo TreinaVISA 2026 · ILPI</span>
                         <h1>Padrão em <em>Conformidade Sanitária</em></h1>
                         <p className="selo-apoio">
-                            Esta ILPI foi auditada pela TreinaVISA em 2026 e cumpriu todos os critérios do selo.
+                            Esta ILPI recebeu o Selo TreinaVISA 2026 porque cumpriu todos os critérios da auditoria do ano.
                         </p>
-                        <a className="btn btn-azul selo-topo-btn" href="#ilpi">Ver os critérios</a>
+                        <a className="btn btn-branco selo-topo-btn" href="#ilpi">Ver os critérios</a>
                     </div>
+                    <img
+                        className="selo-arte"
+                        src="/selo/selo-treinavisa-2026-ilpi.webp"
+                        alt="Selo TreinaVISA 2026: Esta unidade recebeu o Selo TreinaVISA 2026, Padrão em Conformidade Sanitária"
+                        width={800}
+                        height={799}
+                    />
                     <SeloEquipe titulo="Auditoria feita por" pessoas={[ESTER, ANA]} />
                 </div>
             </section>
@@ -151,6 +160,10 @@ export default function SeloIlpi() {
                             </p>
                         </details>
                     </div>
+
+                    <a className="btn btn-linha selo-regras" href={REGRAS_PDF} target="_blank" rel="noopener noreferrer">
+                        Regras completas do selo (PDF)
+                    </a>
 
                     <div className="selo-refs">
                         <p>

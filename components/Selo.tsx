@@ -41,7 +41,7 @@ export function SeloOQueE() {
                 <div className="secao-cabeca">
                     <span className="kicker">O que o selo quer dizer</span>
                     <h2>A unidade manteve o padrão sanitário o ano inteiro</h2>
-                    <p>Recebe o selo toda unidade que cumpre os critérios, sem disputa e sem limite de premiadas.</p>
+                    <p>Recebe o selo toda unidade que cumpre os critérios, sem disputa e sem limite de unidades.</p>
                 </div>
                 <ol className="selo-passos">
                     <li className="cartao">
