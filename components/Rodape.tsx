@@ -8,7 +8,7 @@ export default function Rodape() {
                 <div className="rodape-in">
                     <div>
                         <img src="/logo-new.png" alt="TreinaVISA" width={160} height={34} />
-                        <p style={{ marginTop: 14 }}>Soluções sanitárias com quem já esteve do outro lado.</p>
+                        <p style={{ marginTop: 14 }}>Educação e consultoria sanitária para cada tipo de negócio.</p>
                     </div>
                     <div>
                         <h3>Seu negócio</h3>

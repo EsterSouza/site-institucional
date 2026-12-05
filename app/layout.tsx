@@ -9,7 +9,7 @@ const sourceSans = Source_Sans_3({ subsets: ["latin"], variable: "--font-sans" }
 
 const BASE_URL = "https://www.treinavisa.com.br";
 const DESCRICAO =
-    "Cursos, pastas prontas, vistorias e consultoria sanitária para alimentação, estética e beleza, saúde e ILPI. Soluções sanitárias com quem já esteve do outro lado.";
+    "Cursos, pastas prontas, vistorias e consultoria sanitária para alimentação, estética e beleza, saúde e ILPI. Educação e consultoria sanitária para cada tipo de negócio.";
 
 export const metadata: Metadata = {
     metadataBase: new URL(BASE_URL),
