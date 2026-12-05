@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 };
 
 // PDF das regras no Drive da Ester, com link público (sessão da placa, 05/12/2026).
-const REGRAS_PDF = "https://drive.google.com/file/d/1j4nCYjSgRB85DhTu0RewHjZigRTUI-yY/view";
+const REGRAS_PDF = "https://drive.google.com/file/d/16PTjRVCrdKiqBlPoZUN-cJQktWq-b9U6/view";
 const ZAP_ILPI = whatsapp("Olá! Vim pela página do Selo TreinaVISA e quero a auditoria anual na minha ILPI.");
 const ZAP_FIM = whatsapp("Olá! Vim pela página do Selo TreinaVISA de ILPI e quero conhecer a auditoria sanitária anual.");
 
@@ -110,7 +110,7 @@ export default function SeloIlpi() {
                     <div className="selo-mais">
                         <details>
                             <summary>Qual período a avaliação considera</summary>
-                            <p>A avaliação de 2026 considera todas as vistorias de auditoria feitas na unidade no ano, da primeira até a de dezembro.</p>
+                            <p>A avaliação de 2026 considera todas as vistorias de auditoria feitas na unidade no ano, da primeira até a de dezembro. A quantidade de auditorias feitas em cada unidade também é levada em consideração.</p>
                             <p>
                                 As primeiras vistorias mostram o ponto de partida de cada unidade. Parte das correções pedidas no início depende de obra, compra ou contratação, e precisa de tempo para ficar pronta. Por isso, a média de nota exigida considera só a segunda metade do período avaliado. Os meses anteriores também contam, de outra forma, porque em nenhuma vistoria a unidade pode ter ficado em situação de risco.
                             </p>
