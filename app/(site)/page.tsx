@@ -1,5 +1,5 @@
 import Link from "next/link";
-import LiveDestaque from "@/components/LiveDestaque";
+import HeroHome from "@/components/HeroHome";
 import ItemCard from "@/components/ItemCard";
 import Contato from "@/components/Contato";
 import { EQUIPE, SEGMENTOS, segmento } from "@/content/site";
@@ -11,27 +11,7 @@ export default function Home() {
 
     return (
         <>
-            <section className="abertura">
-                <div className="wrap">
-                    <div className="abertura-topo">
-                        <div>
-                            <span className="kicker">TreinaVISA · educação e serviços sanitários</span>
-                            <h1 style={{ marginTop: 12 }}>Soluções sanitárias com quem já esteve do outro lado.</h1>
-                        </div>
-                        <div>
-                            <p className="abertura-sub">
-                                Aulas, pastas prontas, vistorias e consultoria para alimentação, estética e beleza, saúde e ILPI. Escolha o seu tipo de negócio:
-                            </p>
-                            <nav className="chips" aria-label="Tipos de negócio">
-                                {SEGMENTOS.map((s) => (
-                                    <Link key={s.slug} href={`/${s.slug}`}>{s.nome}</Link>
-                                ))}
-                            </nav>
-                        </div>
-                    </div>
-                    <LiveDestaque />
-                </div>
-            </section>
+            <HeroHome />
 
             {/* Calendário da Black November, desenhado pelo bf26.js. */}
             <div data-bf26-casa="" data-onda="vitrine" />

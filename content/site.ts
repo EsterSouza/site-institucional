@@ -68,7 +68,7 @@ export const EQUIPE: Pessoa[] = [
         bio: "Nutricionista formada há 35 anos, com mais de 20 anos de fiscalização no IVISA-Rio e mais de 5 mil capacitados.",
         foto: "/fotos/rosalia.webp",
         link: LIVE.link,
-        linkTexto: "Live de 01/12",
+        linkTexto: "Replay da live",
     },
 ];
 
@@ -119,15 +119,15 @@ export const SEGMENTOS: Segmento[] = [
         slug: "alimentacao",
         nome: "Alimentação",
         para: "Restaurantes, padarias, confeitarias, cozinhas industriais, buffets e quem produz comida para vender.",
-        resumo: "Live, imersão, pastas prontas e consultoria",
+        resumo: "Replay da live, imersão, pastas prontas e consultoria",
         quem: "Com a nutricionista Ana Roberta e a convidada Rosalia Cova.",
         aprender: [
             {
-                nome: "Live: Festas de fim de ano na cozinha",
-                detalhe: `Com Rosalia Cova. ${LIVE.quando}. ${LIVE.inclui}.`,
-                preco: LIVE.preco,
+                nome: "Replay: Festas de fim de ano na cozinha",
+                detalhe: "Com Rosalia Cova. As 3 horas da live, para rever quando quiser, com acesso por 1 ano.",
+                preco: LIVE.replayPreco,
                 link: LIVE.link,
-                botao: "Garantir ingresso",
+                botao: "Quero o replay",
             },
             {
                 nome: "Imersão em Boas Práticas de Manipulação",
