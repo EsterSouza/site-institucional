@@ -208,7 +208,7 @@ export const SEGMENTOS: Segmento[] = [
     {
         slug: "saude",
         nome: "Saúde",
-        para: "Clínicas, consultórios médicos e odontológicos e demais serviços de saúde.",
+        para: "Clínicas e consultórios médicos e odontológicos, centros cirúrgicos, CME, clínicas com internação e demais serviços de saúde.",
         resumo: "Revestimentos, vistoria e consultoria",
         quem: "Com a enfermeira sanitarista Ester Caiafa.",
         aprender: [],

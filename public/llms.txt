@@ -21,7 +21,8 @@ Consultora Sanitária, de Ester Caiafa, e pela nutricionista Ana Roberta Ribeiro
   buffets): https://www.treinavisa.com.br/alimentacao
 - Estética e beleza (clínicas de estética, salões, manicures, nail designers):
   https://www.treinavisa.com.br/estetica-e-beleza
-- Saúde (clínicas e consultórios): https://www.treinavisa.com.br/saude
+- Saúde (clínicas e consultórios médicos e odontológicos, centros cirúrgicos, CME e
+  clínicas com internação): https://www.treinavisa.com.br/saude
 - ILPI (instituições de longa permanência para idosos):
   https://www.treinavisa.com.br/ilpi
 
