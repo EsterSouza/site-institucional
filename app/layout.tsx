@@ -47,13 +47,13 @@ export const metadata: Metadata = {
         siteName: "TreinaVISA",
         title: "TreinaVISA · Soluções sanitárias por tipo de negócio",
         description: DESCRICAO,
-        images: [{ url: "/compartilhar-treinavisa.png", width: 1200, height: 630, alt: "TreinaVISA: soluções sanitárias com quem já esteve do outro lado" }],
+        images: [{ url: "/compartilhar-treinavisa-dez26.png", width: 1200, height: 630, alt: "TreinaVISA: educação e consultoria sanitária para cada tipo de negócio" }],
     },
     twitter: {
         card: "summary_large_image",
         title: "TreinaVISA · Soluções sanitárias por tipo de negócio",
         description: DESCRICAO,
-        images: ["/compartilhar-treinavisa.png"],
+        images: ["/compartilhar-treinavisa-dez26.png"],
     },
     icons: {
         icon: "/favicon claro.png",
