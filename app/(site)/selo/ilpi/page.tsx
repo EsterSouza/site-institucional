@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 };
 
 // PDF das regras no Drive da Ester, com link público (sessão da placa, 05/12/2026).
-const REGRAS_PDF = "https://drive.google.com/file/d/16PTjRVCrdKiqBlPoZUN-cJQktWq-b9U6/view";
+const REGRAS_PDF = "https://drive.google.com/file/d/1fkbE9FaCrCotqv5EcRa47mr6ZKt6f3Yk/view";
 const ZAP_ILPI = whatsapp("Olá! Vim pela página do Selo TreinaVISA e quero a auditoria anual na minha ILPI.");
 const ZAP_FIM = whatsapp("Olá! Vim pela página do Selo TreinaVISA de ILPI e quero conhecer a auditoria sanitária anual.");
 
@@ -26,7 +26,7 @@ const CRITERIOS = [
     },
     {
         t: "Risco no mínimo Aceitável",
-        d: "Nenhuma vistoria do período foi classificada como Tolerável ou Inaceitável.",
+        d: "Depois da primeira vistoria, nenhuma foi classificada como Tolerável ou Inaceitável.",
     },
     { t: "Nenhuma interdição", d: "A unidade não sofreu interdição em 2026." },
     { t: "Nenhuma multa recente", d: "A vigilância sanitária não aplicou multa à unidade nos últimos seis meses." },
@@ -112,7 +112,7 @@ export default function SeloIlpi() {
                             <summary>Qual período a avaliação considera</summary>
                             <p>A avaliação de 2026 considera todas as vistorias de auditoria feitas na unidade no ano, da primeira até a de dezembro. A quantidade de auditorias feitas em cada unidade também é levada em consideração.</p>
                             <p>
-                                As primeiras vistorias mostram o ponto de partida de cada unidade. Parte das correções pedidas no início depende de obra, compra ou contratação, e precisa de tempo para ficar pronta. Por isso, a média de nota exigida considera só a segunda metade do período avaliado. Os meses anteriores também contam, de outra forma, porque em nenhuma vistoria a unidade pode ter ficado em situação de risco.
+                                As primeiras vistorias mostram o ponto de partida de cada unidade. Parte das correções pedidas no início depende de obra, compra ou contratação, e precisa de tempo para ficar pronta. Por isso, a média de nota exigida considera só a segunda metade do período avaliado. Os meses anteriores também contam, de outra forma, porque a partir da segunda vistoria nenhuma pode ter ficado em situação de risco.
                             </p>
                             <p>
                                 Para uma unidade acompanhada desde junho, a média é feita com as vistorias de outubro, novembro e dezembro. Para uma unidade acompanhada o ano inteiro, com as dos seis últimos meses. Uma vistoria abaixo de 90% nesse trecho não tira a unidade do selo, se a média passar de 90% e a de dezembro também.
