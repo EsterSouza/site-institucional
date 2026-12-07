@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 };
 
 // PDF das regras no Drive da Ester, com link público (sessão da placa, 05/12/2026).
-const REGRAS_PDF = "https://drive.google.com/file/d/1fkbE9FaCrCotqv5EcRa47mr6ZKt6f3Yk/view";
+const REGRAS_PDF = "https://drive.google.com/file/d/1FJHQMJ8AMhBa3wHKU_5x5xjhVVAUoObv/view";
 const ZAP_ILPI = whatsapp("Olá! Vim pela página do Selo TreinaVISA e quero a auditoria anual na minha ILPI.");
 const ZAP_FIM = whatsapp("Olá! Vim pela página do Selo TreinaVISA de ILPI e quero conhecer a auditoria sanitária anual.");
 
@@ -135,13 +135,13 @@ export default function SeloIlpi() {
                         </details>
                         <details>
                             <summary>Como o InspecVISA aplica o método</summary>
-                            <p>As vistorias da TreinaVISA são feitas no InspecVISA, o sistema de inspeção da consultoria. Ele segue a lógica do MARP e adapta a conta à rotina de uma auditoria mensal.</p>
+                            <p>As vistorias do TreinaVISA são feitas no InspecVISA, o sistema de inspeção da consultoria. Ele segue a lógica do MARP e adapta a conta à rotina de uma auditoria mensal.</p>
                             <ul className="conferido">
                                 <li>O roteiro de cada tipo de serviço é montado com itens tirados da legislação sanitária, com a norma citada em cada item.</li>
                                 <li>Cada item é marcado como crítico ou não crítico pelo critério do MARP. Na ILPI, é crítico o item cuja falha pode fazer mal ao residente sem depender de outra falha, e também a falta que a lei pune com interdição, como licença sanitária e responsável técnico.</li>
                                 <li>Cada item recebe uma de quatro respostas: cumpre, não cumpre, não se aplica ou não observado. A resposta fechada deixa a vistoria mais objetiva e repetível de um mês para o outro.</li>
                                 <li>A nota vai de 0 a 100. A falha em item crítico pesa mais, e desde novembro de 2026 pesa também a gravidade do que foi visto: pontual, sistêmica ou risco imediato. As vistorias anteriores mantêm a nota com que foram entregues. A falha que se repete de uma vistoria para outra pesa mais a cada vez.</li>
-                                <li>O relatório mantém os três níveis do MARP e acrescenta o Alto padrão, para a unidade com nota de 90 ou mais e nenhum item crítico em falha. As faixas de nota são da TreinaVISA, feitas para a escala de 0 a 100 do relatório.</li>
+                                <li>O relatório mantém os três níveis do MARP e acrescenta o Alto padrão, para a unidade com nota de 90 ou mais e nenhum item crítico em falha. As faixas de nota são do TreinaVISA, feitas para a escala de 0 a 100 do relatório.</li>
                             </ul>
                         </details>
                         <details>

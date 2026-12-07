@@ -76,7 +76,7 @@ export function SeloFim({ titulo, texto, botao, zap }: { titulo: string; texto: 
                     <a className="btn btn-zap" href={zap} target="_blank" rel="noopener noreferrer">{botao}</a>
                 </div>
                 <div className="selo-hub">
-                    <p>A TreinaVISA também tem aulas, pastas prontas e vistorias para cada tipo de negócio.</p>
+                    <p>O TreinaVISA também tem aulas, pastas prontas e vistorias para cada tipo de negócio.</p>
                     <nav className="chips" aria-label="Tipos de negócio">
                         {SEGMENTOS.map((s) => (
                             <Link key={s.slug} href={`/${s.slug}`}>{s.nome}</Link>
