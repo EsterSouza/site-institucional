@@ -77,15 +77,42 @@ export default function PaginaArtigo({ params }: { params: { slug: string } }) {
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
             {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
             <header className="artigo-topo">
-                <div className="wrap">
+                <div className={`wrap${a.capa ? " artigo-topo-capa" : ""}`}>
+                    <div>
                     <Link href="/blog" className="kicker" style={{ textDecoration: "none" }}>← Blog · {a.segmento}</Link>
                     <h1>{a.titulo}</h1>
                     <p className="post-meta">Por {a.autora} · {dataLonga(a.data)} · {a.leitura} min de leitura</p>
+                    </div>
+                    {a.capa && <img src={a.capa.src} alt={a.capa.alt} width={1200} height={670} />}
                 </div>
             </header>
             <div className="wrap artigo-layout">
                 <div className="artigo-corpo">
                     {a.blocos.map((b, i) => {
+                        if (b.tipo === "h2" && b.numero)
+                            return (
+                                <div key={i} className="artigo-ponto" id={ancora(b.texto)}>
+                                    <span aria-hidden="true">{b.numero}</span>
+                                    <h2>{b.texto}</h2>
+                                    {b.destaque && <p><b>{b.destaque.valor}</b>{b.destaque.texto}</p>}
+                                </div>
+                            );
+                        if (b.tipo === "grafico")
+                            return (
+                                <figure key={i} className="artigo-grafico">
+                                    <h3>{b.titulo}</h3>
+                                    <ul>
+                                        {b.barras.map((x) => (
+                                            <li key={x.rotulo}>
+                                                <span>{x.rotulo}</span>
+                                                <span className="barra"><i style={{ width: `${x.valor}%` }} /><b>{x.valor}%</b></span>
+                                            </li>
+                                        ))}
+                                    </ul>
+                                    <figcaption>{b.legenda}</figcaption>
+                                </figure>
+                            );
+                        if (b.tipo === "confira") return <div key={i} className="artigo-confira"><h3>Confira hoje</h3><p>{b.texto}</p></div>;
                         if (b.tipo === "h2") return <h2 key={i} id={ancora(b.texto)}>{b.texto}</h2>;
                         if (b.tipo === "sumario")
                             return (
@@ -153,9 +180,10 @@ export default function PaginaArtigo({ params }: { params: { slug: string } }) {
                                 <div key={i} className="artigo-cta">
                                     <p>{b.texto}</p>
                                     <a className="btn btn-compra btn-largo" style={{ justifySelf: "start" }} href={b.href} target="_blank" rel="noopener noreferrer">{b.rotulo}</a>
+                                    {b.segundo && <a className="btn btn-branco btn-largo" style={{ justifySelf: "start" }} href={b.segundo.href} target="_blank" rel="noopener noreferrer">{b.segundo.rotulo}</a>}
                                 </div>
                             );
-                        return <p key={i}>{b.texto}</p>;
+                        return <p key={i}>{b.texto}{b.link && <>{" "}<a href={b.link.href} target="_blank" rel="noopener">{b.link.rotulo}</a>.</>}</p>;
                     })}
                     {a.fonte && <p className="artigo-fonte">Fonte: {a.fonte}</p>}
                 </div>
