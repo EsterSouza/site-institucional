@@ -49,7 +49,7 @@ export const EQUIPE: Pessoa[] = [
     {
         nome: "Ester Caiafa",
         papel: "Fundadora · Enfermeira sanitarista",
-        bio: "Especialista em Vigilância Sanitária pelo IVISA-Rio e pós-graduanda em Gestão de Clínicas. Atende clínicas de saúde e estética, salões e ILPIs na Consultora Sanitária.",
+        bio: "Especialista em Vigilância Sanitária pelo IVISA-Rio e pós-graduanda em Gestão de Clínicas. Atende clínicas de saúde, odontologia e estética, salões e ILPIs na Consultora Sanitária.",
         foto: "/fotos/ester.webp",
         link: "https://www.consultorasanitaria.com.br",
         linkTexto: "Consultora Sanitária",

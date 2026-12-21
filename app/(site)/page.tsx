@@ -1,9 +1,12 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import HeroHome from "@/components/HeroHome";
 import ItemCard from "@/components/ItemCard";
 import Contato from "@/components/Contato";
 import { EQUIPE, SEGMENTOS, segmento } from "@/content/site";
 import { ARTIGOS, dataLonga } from "@/content/artigos";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function Home() {
     const aulas = segmento("alimentacao")!.aprender;
