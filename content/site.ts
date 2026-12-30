@@ -96,14 +96,14 @@ export type Segmento = {
 const VISTORIA_ESTER: Item = {
     nome: "Vistoria + Plano de Ação",
     detalhe: "Diagnóstico do seu estabelecimento, com plano de ação priorizado.",
-    preco: "R$ 997 online · R$ 1.297 presencial",
+    preco: "R$ 1.097 online · R$ 1.397 presencial",
     link: "https://vistoria.consultorasanitaria.com.br",
     botao: "Ver a vistoria",
 };
 const PERSONALIZADA_ESTER: Item = {
     nome: "Pasta Sanitária Personalizada",
     detalhe: "Documentos escritos para a rotina do seu serviço, com os dados do seu estabelecimento.",
-    preco: "a partir de R$ 597",
+    preco: "a partir de R$ 657",
     link: "https://pasta-sanitaria.consultorasanitaria.com.br",
     botao: "Ver a pasta",
 };
