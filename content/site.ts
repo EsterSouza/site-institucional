@@ -160,7 +160,7 @@ export const SEGMENTOS: Segmento[] = [
             {
                 nome: "Pasta Sanitária Personalizada para Alimentação",
                 detalhe: "Manual de Boas Práticas, POPs e planilhas feitos para a sua cozinha. Digital ou impressa.",
-                preco: "a partir de R$ 497",
+                preco: "a partir de R$ 557",
                 link: "https://pasta-personalizada-alimentos.consultorasanitaria.com.br",
                 botao: "Ver a pasta",
             },
